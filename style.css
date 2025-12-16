@@ -1,0 +1,72 @@
+body {
+  margin: 0;
+  background: #0b0b0b;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  max-width: 600px;
+  margin: auto;
+  padding: 15px;
+}
+
+h1 {
+  text-align: center;
+  color: #ff3b3b;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 13px;
+  color: #888;
+}
+
+input, textarea {
+  width: 100%;
+  background: #1a1a1a;
+  border: none;
+  color: white;
+  padding: 10px;
+  margin-top: 8px;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+button {
+  width: 100%;
+  margin-top: 8px;
+  padding: 10px;
+  background: #ff3b3b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.post {
+  background: #111;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 8px;
+}
+
+.post-user {
+  color: #ff6b6b;
+  font-weight: bold;
+}
+
+.post-time {
+  font-size: 11px;
+  color: #777;
+}
+
+.post-text {
+  margin-top: 5px;
+  white-space: pre-wrap;
+}

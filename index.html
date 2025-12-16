@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>ArguVerse</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>🌍 ArguVerse</h1>
+  <p class="subtitle">Argumen, opini, dan diskusi universal</p>
+
+  <input id="username" placeholder="Nama samaran">
+
+  <textarea id="content" placeholder="Tulis argumen / postingan kamu..."></textarea>
+
+  <button onclick="post()">Posting</button>
+
+  <div id="feed"></div>
+</div>
+
+<!-- Firebase -->
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
